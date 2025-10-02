@@ -1,0 +1,28 @@
+body{
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.container{
+    display: grid;
+    grid-template-columns: 130px 1fr 150px;
+    grid-template-rows: 100px 2fr 1fr 100px;
+    height: 100vh;
+}
+.header{
+    background-color: crimson;
+}
+.nav{
+    background-color: rgb(169, 92, 107);
+}
+.main{
+    background-color: rgb(147, 64, 111);
+}
+.section{
+    background-color: rgb(117, 11, 99);
+}
+.aside{
+    background-color: rgb(211, 73, 138);
+}
+.footer{
+    background-color: rgb(193, 115, 130);
+}

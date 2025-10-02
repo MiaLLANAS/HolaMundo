@@ -1,0 +1,75 @@
+.body{
+    font-size: 30px;
+    font-family: "Rage Italic", Times, serif;
+}
+.contenedor{
+    color: white;
+    display: grid;
+    height: 100vh;
+    grid-template-columns: 1fr;
+    grid-template-rows: 120px 80px 2fr 1fr 50px;
+    grid-template-areas: "header"
+                            "nav"
+                            "main"
+                            "section"
+                            "footer";
+}
+.header{
+    grid-area: header;
+    background-color: #ab7dd6;
+}
+.nav{
+    grid-area: nav;
+    background-color: dodgerblue;
+}
+.main  {
+    grid-area: main;
+    background-color: #9c6e50;
+}
+.section{
+    grid-area: section;
+    background-color: red;
+}
+.aside{
+    grid-area: aside;
+    background-color: #121256;
+    display: none;
+}
+.footer{
+    grid-area: footer;
+    background-color: #ab7dd6;
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+    .contenedor{
+        color: white;
+        display: grid;
+        height: 100vh;
+        grid-template-columns: 1fr 250px;
+        grid-template-rows: 120px 80px 2fr 1fr 50px;
+        grid-template-areas: "header header"
+                            "nav nav"
+                            "main aside"
+                            "section aside"
+                            "footer footer";
+    }
+    .aside{
+        display: block;
+    }
+}
+
+@media (min-width: 1024px){
+    .contenedor{
+        color: white;
+        display: grid;
+        height: 100vh;
+        grid-template-columns: 230px 1fr 150px;
+        grid-template-rows: 100px 2fr 1fr 100px;
+        grid-template-areas: "header header header"
+                            "nav main aside"
+                            "nav section aside"
+                            "nav footer footer";
+    }
+    .aside{
+        display: block;
+    }
+}

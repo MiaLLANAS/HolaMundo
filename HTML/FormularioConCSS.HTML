@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario con CSS</title>
+    <style>
+        .encabezado{
+            background-color: rgb(90, 87, 87);
+            color: rgb(255, 255, 255);
+            position: fixed;
+            top: 0;
+            margin: 0;
+            width: 100%;    
+            padding: 8px;
+            z-index: 5;
+            font-family:monospace;
+        }
+        .inf{
+            font-family:sans-serif;
+        }
+        .importante{
+            background-color: rgb(160, 225, 228);
+            display: flex;
+            align-items: center;
+            width: 95%;
+            z-index: 1;
+            font-family:sans-serif;
+            box-shadow: 20px 20px 20px rgb(118, 119, 118);
+        }
+        .red{
+            color: red;
+            font-family:sans-serif;
+        }
+        .ciudadano{
+            font-family:sans-serif;
+            display: flex;
+        }
+        .cuadro{
+            background-color: rgb(207, 199, 199);
+            width: 100%;
+            
+        }
+        input[type="text"]{
+            height: 20px;
+            width: 350px;
+            background-color: rgb(207, 199, 199) ; 
+            border: 2px solid rgb(199, 171, 92) ;
+        }
+        .tel{
+            font-family:sans-serif;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+        .cuadro2{
+            background-color: rgb(207, 199, 199);
+            width: 200%;
+            padding: 10px;
+        } 
+        input[type="number"]{
+            height: 20px;
+            width: 50px;
+            background-color: rgb(207, 199, 199) ; 
+            border: 2px solid rgb(199, 171, 92) ;
+        }
+        #tel11{
+            height: 20px;
+            width: 70px;
+            background-color: rgb(207, 199, 199) ; 
+            border: 2px solid rgb(199, 171, 92) ;
+        }
+        #tel22{
+            height: 20px;
+            width: 70px;
+            background-color: rgb(207, 199, 199) ; 
+            border: 2px solid rgb(199, 171, 92) ;
+        }
+       
+        .cuadro3{
+            background-color: rgb(207, 199, 199);
+            width: 250%;
+            padding: 10px;
+        }
+        #email{
+            height: 20px;
+            width: 350px;
+            background-color: rgb(207, 199, 199) ; 
+            border: 2px solid rgb(199, 171, 92) ;
+            flex: 1;
+        }
+        
+        .cuadro4{
+            background-color: rgb(207, 199, 199);
+            width: 250%;
+            padding: 10px;
+        }
+        #email2{
+            height: 20px;
+            width: 350px;
+            background-color: rgb(207, 199, 199) ; 
+            border: 2px solid rgb(199, 171, 92) ;
+            flex: 1;
+        }
+
+        .correo, .correo2 {
+            font-family: sans-serif;
+            display: flex;
+            
+        }
+        
+        .importante2 {
+            width: 400px;       
+            background-color: rgb(160, 225, 228);
+            border: 1px solid #88bfc5;
+            padding: 20px;
+            font-size: 14px;
+            font-family: sans-serif;
+            box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+            margin-left: auto;
+            
+        }
+
+     
+        .cuadro5{
+            background-color: rgb(207, 199, 199);
+            width: 254%;
+            padding: 10px;
+            
+        }
+        .nada{
+            font-family: sans-serif;
+            display: flex;
+        }
+        
+        .nada2{
+            font-family: sans-serif;
+            display: flex;
+        }
+        .cuadro6{
+            background-color: rgb(207, 199, 199);
+            width: 200%;
+            padding: 10px;
+        }
+        #comentarios{
+            background-color: rgb(207, 199, 199) ; 
+            border: 2px solid rgb(199, 171, 92) ;
+        }
+        .codigo{
+            font-family: sans-serif;
+            display: flex;
+        }
+        
+        .cuadro7{
+            background-color: rgb(207, 199, 199);
+            padding: 50px;  
+            width: 6000px;
+        }
+        #codigo{
+            background-color: black;
+            color: white;
+            padding: 5px 10px;
+
+        } 
+        #intentar{
+            background-color: rgb(207, 199, 199) ;
+            border: 2px solid rgb(199, 171, 92) ;
+            padding: 5px 10px;
+        }
+         .importante3 {
+            background-color: rgb(160, 225, 228);
+            border: 1px solid #88bfc5;
+            padding: 20px;
+            font-family: sans-serif;
+            font-size: 14px;
+            box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+            width: 6000px;
+            margin-left: auto;
+        }
+        .reside{
+            font-family: sans-serif;
+            display: flex;
+        }
+        .cuadro8{
+            background-color: rgb(207, 199, 199);
+            width: 700%;
+            padding: 50px;
+            height: 1px;
+        }
+        .pais{
+            font-family: sans-serif;
+            display: flex;
+        }
+        .cuadro9{
+              background-color: rgb(207, 199, 199);
+            width: 600%;
+            padding: 50px;
+            height: 1px;
+        }
+        #boton{
+            font-size: 20px;
+            background-color: rgb(229, 56, 143);
+            color: rgb(199, 171, 92) ;
+        
+         }
+        #codigo1{
+            height: 20px;
+            width: 100px;
+            background-color: rgb(207, 199, 199) ; 
+            border: 2px solid rgb(199, 171, 92) ;
+        }
+
+
+    </style>
+</head>
+<body>
+    <h4 class="encabezado">Paso 3: Llena tus datos</h4><br><br>
+    <h4 class="inf">Información personal</h4>
+    <div class="importante">
+        <h4 class="red">Importante >> </h4>
+        <h4>Tu cita es personal e intransferible</h4>
+        <h4 class="red"><< >></h4>
+        <a href="http://www.google.com">Consulta el aviso de privacidad para más información sobre el tratamiento de tus daros personales</a>
+        <h4 class="red"> <<</h4>
+    </div><br><br>
+
+    <div class="ciudadano">
+        <h4 class="red">* </h4>
+        <h4>Ciudadano:</h4>
+        <div class="cuadro">
+            <div class="red">
+                <label for="nombre">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nombre</label>
+            <label for="app">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Apellido Paterno</label>
+            <label for="am">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Apellido Materno</label>
+            </div>
+            &nbsp;&nbsp;<input type="text" name="nombre" id="nombre">&nbsp;&nbsp;<input type="text" name="app" id="app">&nbsp;&nbsp;<input type="text" name="am" id="am"><br>
+        </div>
+    </div>
+
+    <h4 class="red">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;>>Debes capturar al menos uno de tus apellidos<<</h4>
+    
+    <div class="tel">
+        <h4>Teléfonos con clave LADA:</h4>
+        <div class="cuadro2">
+            <label for="tel1">Teléfono 1: </label><input type="number" name="tel1" id="tel1">&nbsp;<input type="number" name="tel1" id="tel11"><input type="radio" name="opc1" id="opc1"><label for="opc1">Fijo</label><input type="radio" name="opc2" id="opc2"><label for="opc2">Móvil</label><br><br>
+            <label for="tel2">Teléfono 2: </label><input type="number" name="tel2" id="tel2">&nbsp;<input type="number" name="tel2" id="tel22"><input type="radio" name="opc11" id="opc22"><label for="opc11">Fijo</label><input type="radio" name="opc22" id="opc22"><label for="opc22">Móvil</label>
+        </div>
+    </div>
+
+    <div class="correos">
+    <div class="correo">
+        <h4 class="red">*</h4>
+        <h4>Correo eléctronico</h4>
+        <div class="cuadro3">
+            <br><input type="email" name="email" id="email">
+        
+        
+    <div class="importante2">
+        <h4 class="red">Importante</h4>
+        <p> Verifica que tu correo esté correcto ya que te enviaremos la información de tu cita. <<</p>
+        <p>> Si requieres hacer otra cita, para algún familiar o conocido, puedes usar este mismo correo electrónico. <<</p>
+    </div>
+    </div>
+    </div>
+
+    <div class="correo2">
+        <h4 class="red">*</h4>
+        <h4>Confirma tu correo eléctronico</h4>
+        <div class="cuadro4">
+            <br><input type="email" name="email2" id="email2">
+        </div>
+    </div>
+    </div><br>
+
+    <div class="nada">
+        <h4>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</h4>
+        <div>
+            <h4 class="cuadro5">Si necesitas alguna atención especializada indicanoslo:</h4>
+        </div>
+    </div>
+    <div class="nada2">
+        <h4>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</h4>
+        <div class="cuadro6">
+            <textarea name="comentarios" id="comentarios"></textarea>
+        </div>
+    </div><br>
+
+    <div class="codigo">
+        <h4 class="red">*</h4>
+        <h4>Introduce el código como se muestra en la imagen:</h4>
+        <div class="cuadro7">
+            <input type="text" id="codigo1">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<label for="codigo" id="codigo">ezhhav</label>&nbsp;&nbsp;&nbsp;&nbsp;<button id="intentar">Intentar otro</button>
+        </div>
+        <div class="importante3">
+        <h4 class="red">¿Por qué necesitas hacer esto?</h4>
+        <p>Hay programas que usan algunas personas para hacer solicitudes múltiples automatizadas, estos no se pueden pasar esta verificación como lo haces tú.</p>
+    </div>
+    </div><br>
+
+    <div class="reside">
+        <h4>¿Reside en el extrangero?:</h4>
+        <div class="cuadro8">
+            <input type="radio" name="radio1" id="radio1"><label for="radios1">No</label><input type="radio" name="radio2" id="radio2"><label for="radio2">Si</label>
+        </div>
+    </div><br>
+
+    <div class="pais">
+        <h4>Pais de residencia:</h4>
+        <div class="cuadro9">
+            <select name="op" id="op">
+                <option value="opc" selected></option>
+                <option value="opc1">México</option>
+                <option value="opc1">USA</option>
+                <option value="opc1">España</option>
+            </select>
+        </div>
+    </div>
+    <h4 class="red">(*) Datos requeridos</h4><br>
+
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <input type="button" id="boton" value="Confirmar cita">
+</body>
+</html>

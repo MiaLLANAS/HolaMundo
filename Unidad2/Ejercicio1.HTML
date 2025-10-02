@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabla de promedios</title>
+</head>
+<style>
+    th{
+        background-color: beige;
+        color: hotpink;
+    }
+    table, th, td{
+        border: 2px solid pink ;
+
+    }
+    div{
+       border: 5px solid pink; 
+    }
+    table{
+        width: 80%;
+    }
+    th{
+        width: 150px;
+    }
+    .columna1{
+        width: 80px;
+    }
+</style>
+<body>
+            <h4>Promedios de materias</h4>
+    <table>
+        <tr>
+            <th class="columna1">Nombre</th>
+            <th>Matemáticas</th>
+            <th>Taller de BD</th>
+            <th>Programación web</th>
+
+        </tr>
+        <tr>
+            <td>Joshua</td>
+            <td>100</td>
+            <td>80</td>
+            <td>120</td>
+
+        </tr>
+        <tr>
+            <td>Mia</td>
+            <td>100</td>
+            <td>95</td>
+            <td>90</td>
+        </tr>
+        <tr>
+            <td>Jovany</td>
+            <td>100</td>
+            <td>92</td>
+            <td>80</td>
+        </tr>
+
+    </table>
+    <div>
+        <p>Este es un parrafo</p>
+        <a href="http://www.gmail.com">Correo</a>&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="http://www.google.com">Buscador</a>
+
+    </div>
+
+    <img src="/og_clancy.webp" alt="" style="width: 500px; height: 90 px;" title="top">
+    
+    <figure>
+        <img src="/og_clancy.webp" alt="" style="width: 500px; height: 90 px;" title="top">
+        <figcaption>Figura de top</figcaption>
+    </figure>
+
+    <form action="algo.html" method="get">
+        <select name="op" id="">
+            <option value="opc1">Opcion 1 del select</option>
+            <option value="opc2">Opcion 2 del select</option>
+            <option value="opc3" disabled>Opcion 3 del select</option>
+            <option value="opc4" selected>Opcion 4 del select</option>
+            <option value="opc5">Opcion 5 del select</option>
+        </select><br><br>
+
+        <label for="nom">Nombre </label><input type="text" name="nom" id="nom" placeholder="Nombre"  >
+        <br><br>
+        <input type="checkbox" name="v1" id="v1"><label for="">Valor 1</label>
+        <br><br>
+        <input type="radio" name="flores" id="flores1"><label for="flor1">Margarita</label>
+        <input type="radio" name="flores" id="flores2"><label for="flor2">Rosa</label>
+        <input type="radio" name="flores" id="flores3"><label for="flor3">Hortensia</label>
+        <input type="hidden" name="valorOculto" value="123">
+        <br><br>
+        <label for="pass">Password </label>
+        <input type="password" name="pass" id="pass">
+        <br><br>
+        <input type="file" name="" id="">
+        <input type="submit" value="Enviar">
+        <input type="reset" value="Borrar">
+        <br><br>
+        <label for="color">Selecciona el color: </label><input type="color" name="color" id="color"><br><br>
+        <label for="fecha">Fecha: </label><input type="date" name="fecha" id="fecha"><br><br>
+        <label for="fecha2">Fecha y hora: </label><input type="datetime-local" name="fecha2" id="fecha2"><br><br>
+        <label for="mes">Mes: </label><input type="month" name="mes" id="mes"><br><br>
+        <label for="semana">Semana: </label><input type="week" name="semana" id="semana"><br><br>
+        <label for="hora">Hora: </label><input type="time" name="hora" id="hora"><br><br>
+        <label for="edad">Edad: </label><input type="number" name="edad" id="edad" min="3" max="102" required><br><br>
+        <label for="correo">Correo: </label><input type="email" name="correo" id="correo"><br><br>
+        <label for="calidad">Calidad del servicio</label><input type="range" name="calidad" id="calidad" min="0" max="5" step="1" oninput="cal.innerText=this.value "><span id="cal">3</span><br><br>
+        <label for="telefono">Telefono: </label><input type="tel" name="telefono" id="telefono" placeholder="123-456-7889" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"><br><br>
+        <label for="direccion">Escribe tu dirección: </label><input type="url" name="direccion" id="direccion"><br><br>
+        <button type="submit" >Enviar</button>
+        <button type="reset">Borrar</button>
+        <button type="button" onclick="alert('Soy el boton')">Boton</button>
+    </form>
+
+
+
+</body>
+</html>

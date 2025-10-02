@@ -1,0 +1,169 @@
+#barra{
+    background-color: black;
+    
+}
+.navbar-nav .nav-link {
+    color: white !important;
+}
+.navbar-brand img {
+    height: 50px; 
+    width: auto;
+}
+.custom-navba{
+    background-color: rgb(255, 255, 255);
+}
+.navbar-nav{
+    margin-left: auto;
+    font-family:'Courier New', Courier, monospace;
+    font-size: 20px;
+}
+.titulo{
+    font-family:'Courier New', Courier, monospace;
+    color: black;
+    text-align: center;
+}
+img.maxCarrusel{
+    max-width: 300px;
+}
+div.opacidad{
+    opacity: .4;
+}
+div.carousel-item img{
+    margin: 0 auto;
+}
+div.opacidad:hover{
+    opacity: 1;
+}
+
+/* Barra roja */
+.carousel-caption {
+    width: fit-content; /* Se ajusta al tamaño del contenido */
+    left: 50%;
+    transform: translateX(-50%); /* Centra la barra bajo la imagen */
+    bottom: 10px; /* Ajusta la distancia a la imagen */
+    background-color: rgba(255, 87, 51, 0.7); /* Naranja semitransparente */
+    padding: 10px;
+    border-radius: 10px;
+}
+/* Cartas */
+.imagen {
+    position: relative; /* Para que los elementos hijos con position absolute se posicionen respecto a este */
+    display: flex;
+    justify-content: center; /* Centrar horizontalmente */
+    align-items: center; /* Centrar verticalmente */
+}
+
+.imagen img {
+    width: 100%; /* Ajustar la imagen al contenedor */
+    height: auto;
+    align-items: center;
+}
+
+#cartas {
+    position: absolute; /* Coloca las cartas sobre la imagen */
+    top: 50%; /* Centra verticalmente */
+    left: 50%; /* Centra horizontalmente */
+    transform: translate(-50%, -50%); /* Ajuste perfecto al centro */
+    width: 80%; /* Ajustar el tamaño de las cartas */
+}
+
+.card {
+    text-align: center;
+    background: white; /* Fondo blanco con opacidad */
+    backdrop-filter: blur(5px); /* Agregar un efecto de desenfoque */
+}
+div.card:hover{
+    box-shadow: 0 0 30px black;
+
+}
+
+/* Seccion albums */
+#albums{
+    align-items: center;
+}
+.tipo{
+    position: relative;
+    margin-bottom: .5rem;
+}
+.tipo img{
+    width: 100%;
+}
+.tipo:hover img{
+    opacity: 0.2;;
+}
+.tipo:hover .textoImgTipo{
+    opacity: 1;
+}
+.textoImgTipo{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    opacity: 0;
+    font-size: 2rem;
+    transform: translate(-50%,-50%);
+    transition: all 0.5s ease;
+}
+.textoImgTipo a{
+    text-decoration: none;
+    color: black;
+    font-weight: bolds;
+}
+#shop-now{
+    background-color: yellow;
+    border-radius: 6px;
+    
+}
+/*Sección mas albums*/
+.pagination{
+    font-size: 30px;
+    margin-left: 500px;
+    border-radius: 2px;
+}
+/* Sección contacto */
+#contacto{
+    background-color: rgb(0, 0, 0);
+    color: white;
+    margin: 1rem;
+    font-size: 2rem;
+    width: 100vw;
+    min-height: 300px; /* Ajusta según sea necesario */
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    justify-content: center;
+}
+.botonJOIN{
+    font-size: 30px;
+    margin-left: 200px;
+    background-color: grey;
+    border-radius: 2px;
+}
+ .email{
+    text-align:start;
+    margin-left: 600px;
+    font-family:'Courier New', Courier, monospace;
+    margin-top: -200px;
+    
+ }
+ .accordion-button{
+    text-align: center;
+ }
+#LogoContacto{
+    height: 145px;
+    width: 150px;
+    margin-left: 130px;
+}
+.terminos{
+    font-family:'Courier New', Courier, monospace;
+    font-size: 15px;
+    text-align: left ;
+}
+.redes{
+    margin-left: 130px;
+    font-size: medium;
+}
+.email a{
+    text-decoration: none;
+    color:white;
+    font-weight: bolds;
+}

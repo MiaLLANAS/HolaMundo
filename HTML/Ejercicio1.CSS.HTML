@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS basico</title>
+    <style>
+        /*selector{propiedad:valor;}*/
+        body{
+            font-family:inherit;
+        }
+        h1{
+            font-style: italic;
+            color: crimson;
+        }
+        input[type="text"]{
+            background-color: rgb(13, 114, 147);
+            color: rgb(241, 213, 213);
+            border-radius: 4px;
+        }
+        input[type="submit"]{
+            font-size: 20px;
+            background-color: rgb(69, 69, 113);
+            color: aquamarine;
+            border-radius: 10px;
+        }
+        input[type="reset"]{
+            font-size: 20px;
+            background-color: rgb(69, 69, 113);
+            color: aquamarine;
+            border-radius: 10px;
+        }
+        input[type="submit"]:hover{
+            background-color: palevioletred;
+            color: black;
+            font-size: 25px;
+        }
+        input[type="reset"]:hover{
+            background-color: palevioletred;
+            color: black;
+            font-size: 25px;
+        }
+        input[type="submit"]:active{
+            background-color: crimson;
+        }
+        input[type="radio"]:checked{
+            box-shadow: 0 0 3px;
+        }
+        input[type="radio"]:checked + label{
+            background-color: gray;
+        }
+        .formulario{
+            position: fixed;
+        }
+    </style>
+</head>
+<body>
+    <section class="formulario"> 
+    <h1>Uso de básico de CSS</h1>
+    <form action="">
+        <label for="nombre">Nombre </label><input type="text" name="nombre" id="nombre"><br><br>
+        <label for="apellidos">Apellidos </label><input type="text" name="apellido" id="apellidos"><br><br>
+        <label for="correo">Correo </label><input type="email" name="correo" id="correo"><br><br>
+        <label for="comentarios">Comentarios </label><textarea name="comentarios" id="comentarios"></textarea><br><br>
+        <input type="submit" value="Enviar">
+        <input type="reset" value="Borrar"><br><br>
+        <input type="radio" name="opc1" id="opc1" checked><label for="opc1">Opción 1</label><br><br>
+        <input type="radio" name="opc2" id="opc2"><label for="opc2">Opción 2</label><br><br>
+        <input type="radio" name="opc3" id="op3"><label for="opc3">Opción 3</label>
+    </form>
+    </sectius hic inventore totam recusandae, dicta ullam atque, reprehenderit, porro itaque sed! Rem aspernatur omnis accusamus itaque amet dolorum quis consectetur provident, fugit quia atque porro voluptatum possimus dolor.</p>
+</body>
+</html>
