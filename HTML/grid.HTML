@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio Grid</title>
+</head>
+
+<body>
+    <style>
+        body {
+            margin: 0 auto;
+            padding: 0;
+            background-color: black;
+        }
+
+        main {
+            display: grid;
+            gap: 4px;
+            background-color: black;
+            width: 45vw;
+            height: 100vh;
+            margin: auto;
+            grid-template-columns: .1fr .37fr .47fr .9fr .8fr 1fr .2fr .3fr .4fr;
+            grid-template-rows: .3fr .7fr 1.5fr 3fr .6fr 1.7fr 1.6fr 1.5fr .25fr .2fr;
+            grid-template-areas:
+                "b1 b1 b1 b1 b1 b1 b1 b1 b2 b2"
+                "n1 b3 b3 a1 a1 a1 a1 a1 b2 b2"
+                "n1 b4 b5 z1 z1 b6 b6 b6 b7 b7"
+                "n1 n2 r1 r1 r2 b6 b6 b6 b7 b7"
+                "n1 n2 r1 r1 r2 b8 b8 b8 b7 b7"
+                "n1 n2 b9 b9 n3 z2 z2 z2 b7 b7"
+                "b10 a2 a2 a2 n3 z2 z2 z2 b7 b7"
+                "b10 a2 a2 a2 b11 r3 r3 r3 a3 a3"
+                "b10 b12 b12 b12 b11 r3 r3 r3 a3 a3"
+                "b10 b12 b12 b12 b13 r4 r4 r4 a3 a3";
+        }
+
+        .blanco1, .blanco2, .blanco3, .blanco4, .blanco5, .blanco6, .blanco7, .blanco8, .blanco9, .blanco10, .blanco11, .blanco12, .blanco13 {
+            background-color: white;
+        }
+
+        .black1, .black2, .black3 {
+            background-color: black;
+        }
+
+        .amarillo1, .amarillo2, .amarillo3 {
+            background-color: yellow;
+        }
+
+        .azul1, .azul2 {
+            background-color: blue;
+        }
+
+        .rojo1, .rojo2, .rojo3, .rojo4 {
+            background-color: red;
+        }
+
+        .blanco1 {
+            grid-area: b1;
+        }
+
+        .blanco2 {
+            grid-area: b2;
+        }
+
+        .blanco3 {
+            grid-area: b3;
+        }
+
+        .blanco4 {
+            grid-area: b4;
+        }
+
+        .blanco5 {
+            grid-area: b5;
+        }
+
+        .blanco6 {
+            grid-area: b6;
+        }
+
+        .blanco7 {
+            grid-area: b7;
+        }
+
+        .blanco8 {
+            grid-area: b8;
+        }
+
+        .blanco9 {
+            grid-area: b9;
+        }
+
+        .blanco10 {
+            grid-area: b10;
+        }
+
+        .blanco11 {
+            grid-area: b11;
+        }
+
+        .blanco12 {
+            grid-area: b12;
+        }
+
+        .blanco13 {
+            grid-area: b13;
+        }
+
+        .black1 {
+            grid-area: n1;
+        }
+
+        .black2 {
+            grid-area: n2;
+        }
+
+        .black3 {
+            grid-area: n3;
+        }
+
+        .amarillo1 {
+            grid-area: a1;
+        }
+
+        .amarillo2 {
+            grid-area: a2;
+        }
+
+        .amarillo3 {
+            grid-area: a3;
+        }
+
+        .azul1 {
+            grid-area: z1;
+        }
+
+        .azul2 {
+            grid-area: z2;
+        }
+
+        .rojo1 {
+            grid-area: r1;
+        }
+
+        .rojo2 {
+            grid-area: r2;
+        }
+
+        .rojo3 {
+            grid-area: r3;
+        }
+
+        .rojo4 {
+            grid-area: r4;
+        }
+    </style>
+
+</body>
+<main>
+    <div class="blanco1"></div>
+    <div class="blanco2"></div>
+
+    <div class="black1"></div>
+    <div class="blanco3"></div>
+    <div class="amarillo1"></div>
+
+    <div class="blanco4"></div>
+    <div class="blanco5"></div>
+    <div class="azul1"></div>
+    <div class="blanco6"></div>
+    <div class="blanco7"></div>
+
+    <div class="black2"></div>
+    <div class="rojo1"></div>
+    <div class="rojo2"></div>
+
+    <div class="blanco8"></div>
+
+    <div class="blanco9"></div>
+    <div class="black3"></div>
+    <div class="azul2"></div>
+
+    <div class="blanco10"></div>
+    <div class="amarillo2"></div>
+
+    <div class="blanco11"></div>
+    <div class="rojo3"></div>
+    <div class="amarillo3"></div>
+
+    <div class="blanco12"></div>
+
+    <div class="blanco13"></div>
+    <div class="rojo4"></div>
+
+</main>
+</main>
+
+
+</html>

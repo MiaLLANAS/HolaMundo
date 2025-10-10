@@ -27,7 +27,10 @@
         }
         .row2{
             margin-top: 25px;
-
+        }
+        .row3{
+            justify-content: center;
+            margin-top: 50%;
         }
         .boton{
             display: flex;
@@ -37,19 +40,28 @@
         input[type="button"]{
             font-size: 40px;
         }
+       
     </style>
 </head>
 
 <body>
+        <div class="row3">
+             <img src="../IMG/fondo.png" alt="Fondo" name="imgInterna" id="preview">
+        </div>
     <div class="container">
-        <center>
+          
         <div class="row1">
             <img src="../IMG/4to album top.jpg" alt="" id="img1">
             <img src="../IMG/6to album top.jpg" alt="" id="img2">
             <img src="../IMG/8vo album top.jpg" alt="" id="img3">
             <img src="../IMG/9no album top.jpg" alt="" id="img4">
-        </div></center>
+        </div>
+
         <div class="row2">
+
+  
+
+        <div class="row4">
             <img src="../IMG/fondo.png" alt="Fondo" name="imgInterna">
             <img src="../IMG/fondo.png" alt="Fondo" name="imgInterna">
             <img src="../IMG/fondo.png" alt="Fondo" name="imgInterna">
@@ -66,13 +78,54 @@
             <img src="../IMG/fondo.png" alt="Fondo" name="imgInterna">
             <img src="../IMG/fondo.png" alt="Fondo" name="imgInterna">
             <img src="../IMG/fondo.png" alt="Fondo" name="imgInterna">
+            <label id="path"></label>
         </div>
+
+        </div>
+        
         <div class="button">
-            <button type="reset">Borrar</button>
+            <input type="button" value="Borrar" id="borrar">
         </div>
+        <label id="path" data-ruta="estaeslaruta"></label>
         <script>
-            let img1 = document.getElementById(img1);
-            console.log(img1);
+            let img1 = document.getElementById("img1");
+            let img2 = document.getElementById("img2");
+            let img3 = document.querySelector("#img3");
+            let img4 = document.querySelector("#img4");
+            let preview = document.getElementById("preview")
+            generarImg();
+            let imgInterna = document.getElementsByName("imgInterna");
+            let labelPath = document.querySelector("#path");
+            let borrar = document.getElementById("borrar")
+
+            const paths = ["../IMG/4to album top.jpg", "../IMG/6to album top.jpg", "../IMG/8vo album top.jpg", "../IMG/9no album top.jpg"];
+            img1.addEventListener("click", function(){labelPath.dataset.ruta = paths[0]; console.log(labelPath); preview.src = labelPath.dataset.ruta;});
+            img2.addEventListener("click", function(){labelPath.dataset.ruta = paths[1]; console.log(labelPath); preview.src = labelPath.dataset.ruta;});
+            img3.addEventListener("click", function(){labelPath.dataset.ruta = paths[2]; console.log(labelPath); preview.src = labelPath.dataset.ruta;});
+            img4.addEventListener("click", function(){labelPath.dataset.ruta = paths[3]; console.log(labelPath); preview.src = labelPath.dataset.ruta;});
+
+            console.log(labelPath);
+            
+            imgInterna = Array.from(imgInterna);
+            imgInterna.forEach(img => {
+                img.addEventListener("click", function(){
+                    if(labelPath.dataset.ruta)
+                    img.src = labelPath.dataset.ruta;
+                else 
+                    alert("Selecciona la imagen");
+                })
+            });
+
+            function generarImg(){
+                let row2 = document.querySelector(".row2");
+                for(let i=1; i<=16; i++){
+                    let imgInt = document.createElement("img");
+                    imgInt.src = "../IMG/fondo.png";
+                    imgInt.name = "imgInterna";
+                    imgInt.alt = "fondo";
+                    row2.appendChild(imgInt);
+                }
+            }
 
         </script>
 
